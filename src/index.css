@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ✅ Custom variants must come after tailwind directives */
+@custom-variant dark (&:where([dark-theme=dark], [dark-theme=dark] *));
